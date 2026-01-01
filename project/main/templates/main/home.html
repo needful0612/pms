@@ -1,0 +1,19 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>home</title>
+</head>
+<body>
+    <h2>home</h2>
+    
+    <p>hello, {{user.name}}</p>
+    <form method="POST" action="{% url 'auth.logout' %}">
+        {% csrf_token %}
+
+        <button type="submit">Logout</button>
+    </form>
+
+</body>
+</html>

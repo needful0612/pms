@@ -1,0 +1,79 @@
+:root {
+    /* Primary Colors */
+    --blue: #007bff;
+    --indigo: #6610f2;
+    --purple: #6d49cb;
+    --pink: #e83e8c;
+    --red: #dc3545;
+    --orange: #fd7e14;
+    --yellow: #ffc107;
+    --green: #28a745;
+    --teal: #20c997;
+    --cyan: #17a2b8;
+
+    /* Neutrals */
+    --white: #ffffff;
+    --light-gray: #f8f9fa;
+    --gray: #a4a3a8;
+    --gray-gray-dark: #414141;
+    --gray-mid: #333333;
+    --gray-dark: #252424;
+    --black: #000000;
+
+    /* bg */
+    --bg-dark: #28272d;
+    --bg-light: #eaeaea;
+
+    /* informations */
+    --success: #2f7549;
+    --info: #428fdc;
+    --warning: #995715;
+    --danger: #c02f12;
+
+    --breakpoint-xs: 0;
+    --breakpoint-sm: 576px;
+    --breakpoint-md: 768px;
+    --breakpoint-lg: 992px;
+    --breakpoint-xl: 1200px;
+
+    /* height */
+    --height-topbar: 7vh;
+
+    --height-panel: 92vh;
+    --height-panel-header: 5vh;
+    --height-panel-content: 87vh;
+
+    /* default theme: dark */
+    --background-panel: var(--black);
+    --background-main: var(--gray-dark);
+
+    --background-hover: var(--gray-mid);
+    --background-active: var(--gray-gray-dark);
+
+    --background-scroll: var(--gray);
+    --background-scroll-track: var(--gray-black);
+
+    /* border */
+    --border-normal: var(--gray-gray-dark);
+    --border-panel: var(--gray-gray-dark);
+
+    /* text */
+    --color-active: var(--white);           /*文字*/
+    --color-inactive: var(--gray); 
+    --color-menu: var(--light-gray); 
+    --color-normal: var(--light-gray); 
+}
+
+/* Light Theme */
+:root.light {
+    --background-panel: var(--white);
+    --background-main: var(--light-gray);
+    --background-scroll: var(--white);
+    --background-scroll-track: var(--gray);
+
+    --border-panel: var(--gray);
+
+    --color-active: var(--gray-dark);           /* Dark text for light theme */
+    --color-inactive: var(--gray-dark);         /* Slightly darker text */
+    --color-menu: var(--black); 
+}

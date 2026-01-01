@@ -1,0 +1,26 @@
+{% extends 'pms/layout/base.html' %}
+
+{% block title %}Welcome to pms{% endblock %}
+
+{% block stylesheet %}
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'pms/css/home/project_card.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<div>
+    <h1>Projects</h1>
+</div>
+
+<section>
+    <div class="card-container">
+        {% include 'pms/components/home/project_card.html' with project_url='#' name='Project Alpha' visibility='private' description='This is a mock project description.' last_updated='2 days ago' language='Python' stars=42 %}
+
+        {% include 'pms/components/home/project_card.html' with project_url='#' name='Project Beta' visibility='private' description='This is another mock project description.' last_updated='3 days ago' language='Python' stars=42 %}
+    </div>
+
+    <div>
+</section>
+
+{% endblock %}

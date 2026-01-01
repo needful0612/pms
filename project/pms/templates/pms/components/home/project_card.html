@@ -1,0 +1,31 @@
+<div class="project-card">
+
+    <div class="project-header">
+        <a href="{{ project_url }}" class="project-name">
+            {{ name }}
+        </a>
+
+        {% if visibility %}
+        <span class="project-badge">{{ visibility }}</span>
+        {% endif %}
+    </div>
+
+    {% if description %}
+    <p class="project-description">{{ description }}</p>
+    {% endif %}
+
+    <div class="project-meta">
+        {% if last_updated %}
+        <span> Updated {{ last_updated }}</span>
+        {% endif %}
+
+        {% if language %}
+        <span> lang {{ language }}</span>
+        {% endif %}
+
+        {% if stars is not None %}
+        <span> stars {{ stars }}</span>
+        {% endif %}
+    </div>
+
+</div>

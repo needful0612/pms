@@ -1,0 +1,66 @@
+/* ===== PROJECT CARD (GitLab-style) ===== */
+.project-card {
+    background: var(--background-panel);
+    color: var(--color-normal);
+    border: 1px solid var(--border-panel);
+    border-radius: 8px;
+    padding: 1rem 1.2rem;
+    margin-bottom: 1rem;
+
+    display: flex;
+    flex-direction: column;
+    gap: 0.6rem;
+
+    transition: background 0.15s ease, border-color 0.15s ease;
+}
+
+.project-card:hover {
+    background: var(--background-hover);
+    border-color: var(--gray-mid);
+}
+
+/* Header Row: name + visibility badge */
+.project-header {
+    display: flex;
+    justify-content: space-between;
+    align-items: center;
+}
+
+/* Project name */
+.project-name {
+    font-size: 1.1rem;
+    font-weight: 600;
+    color: var(--color-active);
+    text-decoration: none;
+}
+
+.project-name:hover {
+    text-decoration: underline;
+}
+
+/* Visibility badge */
+.project-badge {
+    background: var(--gray-mid);
+    color: var(--white);
+    padding: 0.2rem 0.55rem;
+    border-radius: 10px;
+    font-size: 0.75rem;
+    text-transform: uppercase;
+}
+
+/* Description text */
+.project-description {
+    margin: 0;
+    color: var(--color-inactive);
+    font-size: 0.85rem;
+    line-height: 1.3rem;
+}
+
+/* Meta info row */
+.project-meta {
+    font-size: 0.8rem;
+    display: flex;
+    gap: 1.2rem;
+    flex-wrap: wrap;
+    color: var(--color-inactive);
+}

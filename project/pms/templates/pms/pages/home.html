@@ -1,0 +1,31 @@
+{% extends 'pms/layout/base.html' %}
+
+{% block title %}Welcome to pms{% endblock %}
+
+{% block stylesheet %}
+    {% load static %}
+    <link rel="stylesheet" href="{% static 'pms/css/home/info_card.css' %}">
+{% endblock %}
+
+{% block content %}
+
+<h1>Welcome, {{ user.username }}!</h1>
+<section>
+    <div class="card-container">
+        {% with entity="Tasks" action="Authored by you" amount=0 %}
+            {% include 'pms/components/home/info_card.html' %}
+        {% endwith %}
+        
+        {% with entity="Tasks" action="Assigned to you" amount=5 %}
+            {% include 'pms/components/home/info_card.html' %}
+        {% endwith %}
+
+        {% with entity="Tasks" action="Approved by you" amount=16 %}
+            {% include 'pms/components/home/info_card.html' %}
+        {% endwith %}
+    </div>
+
+    <div>
+</section>
+
+{% endblock %}
